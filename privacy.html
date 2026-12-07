@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy — HomeVault</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">H</div>
+    <h1>Privacy policy</h1>
+  </header>
+  <p class="meta">Effective 7 December 2026 · Applies to the HomeVault apps for macOS, iOS and Android and the HomeVault browser extension.</p>
+
+  <h2>The short version</h2>
+  <p>HomeVault does not collect, store, sell or share any of your data. Your vault is encrypted on your own devices and stored in your own Google Drive. The developer of HomeVault runs no servers and cannot see your passwords or any other information you keep in HomeVault.</p>
+
+  <h2>What HomeVault stores, and where</h2>
+  <ul>
+    <li><strong>Your vault</strong> (logins, notes and settings) is encrypted on your device with XChaCha20-Poly1305, using keys derived from your master password and your Secret Key. Only the encrypted files are written to a folder in your Google Drive and to a local cache on your devices.</li>
+    <li><strong>Your master password</strong> is never stored or sent anywhere.</li>
+    <li><strong>Your Secret Key</strong> and the Google sign-in token are stored only on your devices, in the operating system's secure storage (Keychain on Apple devices, Keystore on Android).</li>
+    <li><strong>Public keys and the display name</strong> you choose are stored, unencrypted, in the vault folder so the people you share with can verify you.</li>
+  </ul>
+
+  <h2>How HomeVault uses Google user data</h2>
+  <p>HomeVault asks Google for permission to access Google Drive. It uses that access only to create, read, update and delete its own encrypted vault files in a HomeVault folder in your Drive, so your vault stays in sync between your devices and the people you share it with. HomeVault does not read, change or delete any other files in your Drive.</p>
+  <p>Google user data obtained by HomeVault is used only to provide this sync feature. It is not transferred to anyone, not used for advertising, not sold, not used to build user profiles, and not used to train artificial-intelligence or machine-learning models. No human reads it.</p>
+  <p>HomeVault's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+  <h2>Analytics, tracking and third parties</h2>
+  <p>HomeVault contains no analytics, crash reporting, advertising or tracking code. Apart from Google Drive, which you choose to connect, it does not communicate with any third-party service.</p>
+
+  <h2>Removing your data</h2>
+  <ul>
+    <li>Delete the HomeVault folder from your Google Drive to remove your stored vault.</li>
+    <li>Remove HomeVault's access to your Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Uninstalling the apps removes the local cache and keys from your devices.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>HomeVault is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="https://github.com/andrerleite/homevault-site/issues">open an issue on GitHub</a>.</p>
+
+  <footer>
+    <a href="index.html">HomeVault</a>
+    <a href="https://github.com/andrerleite/homevault-site/issues">Contact</a>
+  </footer>
+</main>
+</body>
+</html>
